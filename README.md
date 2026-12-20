@@ -64,4 +64,4 @@ npm run test     # Run tests
 
 ## License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
